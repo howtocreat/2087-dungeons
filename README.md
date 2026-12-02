@@ -29,3 +29,7 @@ The project uses built-in Unity packages. The game interface and story dialogue 
 - **Esc** to pause, save, or return to the main menu.
 
 The game saves progress automatically. You can find your JSON saves through the folder button on the main menu. Importing a save creates a separate slot. Reloading a save made during a fight starts at the pre-battle checkpoint.
+
+## Usage and rights
+
+The official Windows build may be downloaded and run for personal, non-commercial use. The Unity project and original Python text game are available for inspection and reference. [Usage and rights](USAGE.md)
